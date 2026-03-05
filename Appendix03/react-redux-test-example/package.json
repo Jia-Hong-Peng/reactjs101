@@ -10,7 +10,7 @@
   "author": "kdchang",
   "license": "MIT",
   "dependencies": {
-    "immutable": "^3.8.1",
+    "immutable": "^5.1.5",
     "react": "^15.3.0",
     "react-dom": "^15.3.0",
     "react-redux": "^4.4.5",
@@ -40,6 +40,6 @@
     "redux-logger": "^2.6.1",
     "redux-mock-store": "^1.2.0",
     "webpack": "^1.13.1",
-    "webpack-dev-server": "^1.14.1"
+    "webpack-dev-server": "^5.2.3"
   }
 }
